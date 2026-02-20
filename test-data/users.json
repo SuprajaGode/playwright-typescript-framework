@@ -1,0 +1,19 @@
+{
+  "validUser": {
+    "name": "Supraja Gode",
+    "email": "supraja.gode@test.com",
+    "password": "TestPass123!"
+  },
+  "invalidUser": {
+    "name": "",
+    "email": "invalid-email",
+    "password": "123"
+  },
+  "apiTestData": {
+    "newUser": {
+      "name": "API Test User",
+      "email": "api.test@example.com",
+      "username": "api_tester"
+    }
+  }
+}
